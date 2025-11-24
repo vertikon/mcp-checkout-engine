@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
+	"github.com/vertikon/mcp-checkout-engine/internal/domain/entities"
 )
 
 // MemoryRepository defines interface for memory persistence

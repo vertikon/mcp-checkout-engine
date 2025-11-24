@@ -8,7 +8,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-checkout-engine/pkg/logger"
 	"go.uber.org/zap"
 	"gopkg.in/yaml.v3"
 )
